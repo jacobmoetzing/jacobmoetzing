@@ -26,13 +26,12 @@ const jacob = {
 ## Selected work
 
 <p align="center">
-  <a href="https://jacob-moetzing.me/#work"><img src="assets/project-honey.svg" width="49%" alt="Hunter Honey: design for an online shop that sells honey. UI/UX design, e-commerce."></a>
-  <a href="https://jacob-moetzing.me/#work"><img src="assets/project-game.svg" width="49%" alt="Basic Web Game: a small game that runs in the browser. Game development."></a>
+  <a href="https://arcade.jacob-moetzing.me/"><img src="assets/project-arcade.svg" width="99%" alt="Pixel Arcade: ten retro pixel games in the browser, from Pong to laser puzzles. Game development, React, Canvas."></a>
   <a href="https://jacob-moetzing.me/#work"><img src="assets/project-gallery.svg" width="49%" alt="Image Gallery: a website for browsing a collection of images. Web development."></a>
   <a href="https://jacob-moetzing.me/#work"><img src="assets/project-discord.svg" width="49%" alt="Discord Bot: a bot that works inside Discord servers. Backend."></a>
 </p>
 
-The code of my portfolio is public: [jacobmoetzing/portfolio](https://github.com/jacobmoetzing/portfolio), built with Next.js, React and Sass.
+The code of two projects is public: [pixel-arcade](https://github.com/jacobmoetzing/pixel-arcade), built with React and a small canvas engine, and [my portfolio](https://github.com/jacobmoetzing/portfolio), built with Next.js, React and Sass.
 
 ## Tools I use
 
