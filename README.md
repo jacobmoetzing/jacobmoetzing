@@ -27,7 +27,7 @@ const jacob = {
 
 <p align="center">
   <a href="https://arcade.jacob-moetzing.me/"><img src="assets/project-arcade.svg" width="99%" alt="Pixel Arcade: ten retro pixel games in the browser, from Pong to laser puzzles. Game development, React, Canvas."></a>
-  <a href="https://jacob-moetzing.me/#work"><img src="assets/project-gallery.svg" width="49%" alt="Image Gallery: a website for browsing a collection of images. Web development."></a>
+  <a href="https://unterwegs.jacob-moetzing.me/"><img src="assets/project-unterwegs.svg" width="49%" alt="Unterwegs: my travel photos, sorted by place and date. Web development, Next.js, Supabase."></a>
   <a href="https://jacob-moetzing.me/#work"><img src="assets/project-discord.svg" width="49%" alt="Discord Bot: a bot that works inside Discord servers. Backend."></a>
 </p>
 
